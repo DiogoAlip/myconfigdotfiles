@@ -1,0 +1,21 @@
+{
+  "Console Log": {
+    "prefix": "clg",
+    "body": ["console.log($1)"],
+    "description": "Log to console"
+  },
+  "Arrow Function": {
+    "prefix": "afn",
+    "body": ["const ${1:name} = (${2:args}) => {", "\t$0", "}"],
+    "description": "Create an arrow function"
+  },
+  "React Component": {
+    "prefix": "rafc",
+    "body": [
+      "export const ${1:component} = () => {",
+      "return <h1>${2:title}<h1>",
+      "}"
+    ],
+    "description": "Create a component"
+  }
+}
