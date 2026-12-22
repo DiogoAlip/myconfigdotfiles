@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-STATE_FILE="${TMUX_STATE_FILE:-$HOME/.tmux-session-state}"
+STATE_FILE="${TMUX_STATE_FILE:-$HOME/.config/tmux/.tmux-session-state}"
 
 save_sessions() {
   if ! tmux info &>/dev/null; then
