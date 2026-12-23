@@ -4,3 +4,7 @@ configstore/
 flutter/
 manicode/
 colima/
+tmux/restore.log
+tmux/.tmux-session-state
+nvim/.last_alpha
+nvim/.last-theme
