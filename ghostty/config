@@ -96,7 +96,7 @@ selection-foreground = f3f6f9
 
 # Cursor Style
 cursor-style = block
-cursor-style-blink = false
+cursor-style-blink = true
 shell-integration-features = no-cursor
 
 # Ghostty prerelease version
